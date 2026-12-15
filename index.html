@@ -17,6 +17,7 @@
   <nav class="container nav__row" aria-label="Main">
     <a class="nav__mark" href="index.html"><img src="assets/icon.svg" width="28" height="28" alt="">Russel King Enriquez</a>
     <a class="nav__link" href="index.html#projects" data-i18n="nav.projects">Projects</a>
+    <a class="nav__link" href="ai-for-your-team.html" data-i18n="nav.team">AI for your team</a>
     <a class="nav__link" href="recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
     <div class="tray" role="group" aria-label="Language / Wika">
       <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
@@ -102,6 +103,14 @@
     </div>
   </section>
 
+  <section class="container section">
+    <div class="head"><h2 data-i18n="ways.h2">Two other ways to start</h2><p class="lead" data-i18n="ways.lede">For when your team wants to use AI and needs a plan or practice first.</p></div>
+    <div class="pair">
+      <article class="cut panel"><h3>AI Strategy</h3><p class="lead" data-i18n="ways.s">A written plan for where AI helps your business, and where it doesn’t.</p><a class="key" href="ai-for-your-team.html#strategy" data-i18n="ways.so">See AI Strategy</a></article>
+      <article class="cut panel"><h3>Team Teaching</h3><p class="lead" data-i18n="ways.t">Live sessions where your staff practise on their own everyday tasks.</p><a class="key" href="ai-for-your-team.html#teaching" data-i18n="ways.to">See Team Teaching</a></article>
+    </div>
+  </section>
+
   <section class="container section--s">
     <div class="head"><h2 data-i18n="side.h2">Two side projects</h2></div>
     <div class="pair">
@@ -128,13 +137,22 @@
         <ol class="next">
           <li><span data-i18n="form.n1">I reply to your email.</span></li>
           <li><span data-i18n="form.n2">We talk for 20 minutes about how the work runs today.</span></li>
-          <li><span data-i18n="form.n3">I send you one page on what I’d fix first.</span></li>
+          <li><span data-i18n="form.n3">I send you one page on one problem, with a next step.</span></li>
         </ol>
       </div>
       <form class="form cut" data-endpoint="" novalidate>
         <div class="input">
           <label for="email" data-i18n="form.email">Your email</label>
           <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="form-help">
+        </div>
+        <div class="input">
+          <label for="service" data-i18n="form.service">What do you need?</label>
+          <select id="service" name="service">
+            <option value="Not sure" data-i18n="svc.unsure">Not sure yet</option>
+            <option value="Automation" data-i18n="svc.auto">Automated reports and alerts</option>
+            <option value="AI Strategy">AI Strategy</option>
+            <option value="Team Teaching">Team Teaching</option>
+          </select>
         </div>
         <div class="input">
           <label for="message" data-i18n="form.msg">What keeps going wrong? (optional)</label>

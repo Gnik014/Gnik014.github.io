@@ -1,6 +1,58 @@
 // Language switch and the contact form. The English text lives in the HTML;
 // only the site's own text has a Filipino version. Project write-ups stay in English.
 const FIL = {
+  'nav.team': 'AI para sa team mo',
+  'ways.h2': 'Dalawa pang paraan para magsimula',
+  'ways.lede': 'Para sa team na gustong gumamit ng AI pero kailangan muna ng plano o practice.',
+  'ways.s': 'Nakasulat na plano kung saan makakatulong ang AI sa negosyo mo, at kung saan hindi.',
+  'ways.so': 'Tingnan ang AI Strategy',
+  'ways.t': 'Live sessions kung saan sarili nilang gawain sa trabaho ang pinapractice ng staff mo.',
+  'ways.to': 'Tingnan ang Team Teaching',
+  'form.service': 'Ano ang kailangan mo?',
+  'svc.unsure': 'Hindi pa sigurado',
+  'svc.auto': 'Automated na reports at alerts',
+
+  'team.title': 'AI para sa team mo: Russel King Enriquez',
+  'team.h1': 'AI na magagamit talaga ng team mo.',
+  'team.lede': 'Dalawang package para sa maliliit na negosyo: isang nakasulat na plano, o pagtuturo sa staff mo.',
+  'team.cta': 'Magtanong tungkol sa package',
+  'team.see': 'Tingnan ang dalawa',
+  'team.pick': 'Plano muna, o practice muna',
+  'team.picklede': 'Hiwalay ang bawat isa. Puwedeng isa lang, o plano muna bago ang pagtuturo.',
+  'team.s0': 'Planong magagamit mo, kasama man ako o hindi.',
+  'team.s1': 'Isang usapan natin, at hanggang tatlo kasama ang staff mo',
+  'team.s2': 'Kung paano tumatakbo ang trabaho ngayon',
+  'team.s3': 'Ang tatlong pinakamagandang paggamitan ng AI o automation',
+  'team.s4': 'Kung ano ang hindi dapat galawin, tinatayang gastos, at kung ano ang uunahin',
+  'team.s5': 'Isang oras na call para pag-usapan ang plano',
+  'team.sw': 'Tapos sa loob ng dalawang linggo mula sa bayad.',
+  'team.sb': 'Magtanong tungkol sa AI Strategy',
+  'team.t0': 'Magpa-practice ang staff mo sa sarili nilang gawain.',
+  'team.t1': 'Maikling call para piliin ang mga gawaing ipa-practice',
+  'team.t2': 'Dalawang live session na tig-2 oras, isang linggo ang pagitan',
+  'team.t3': 'Hanggang 10 tao, online o in person sa Cavite at Metro Manila',
+  'team.t4': 'Maikling nakasulat na guide na maiiwan sa inyo',
+  'team.t5': 'Dalawang linggong puwedeng magtanong sa email',
+  'team.tw': 'Gabi o weekend ang sessions. Sagot mo ang AI subscriptions, at ang pamasahe ko kung in person.',
+  'team.tb': 'Magtanong tungkol sa Team Teaching',
+  'team.how': 'Alam mo ang presyo bago ka magbayad',
+  'team.howlede': 'Fixed ang presyo, napagkasunduan bago magsimula, at buong binabayaran nang upfront.',
+  'team.f1': 'Mag-usap', 'team.f1p': 'Libreng 20 minutong usapan tungkol sa kailangan mo.',
+  'team.f2': 'Magkasundo', 'team.f2p': 'Isang pahina: saklaw, petsa, presyo at confidentiality. Pareho tayong pipirma.',
+  'team.f3': 'Magbayad', 'team.f3p': 'Magpapadala ako ng invoice para sa buong halaga.',
+  'team.f4': 'Magsimula', 'team.f4p': 'Magsisimula ang trabaho kapag bayad na ang invoice.',
+  'team.ref': 'Kung magbago ang plano',
+  'team.r1': 'Nag-cancel ka bago magsimula ang trabaho', 'team.r1p': 'Buong refund.',
+  'team.r2': 'Hindi ko naibigay ang napagkasunduan', 'team.r2p': 'Buong refund.',
+  'team.r3': 'Nagbago ang isip mo pagkatapos magsimula', 'team.r3p': 'Walang refund.',
+  'team.r4': 'Kailangan mong ilipat ang isang session', 'team.r4p': 'Isang beses, kung magsasabi ka tatlong araw bago nito.',
+  'team.me': 'Sino ang makakasama mo',
+  'team.me1': 'Trabaho', 'team.me1p': 'Data analyst ako at gumagawa ng automation gamit ang AI tools.',
+  'team.me2': 'Pagtuturo', 'team.me2p': 'Nag-coach ako ng junior analysts, pati kung paano ipaliwanag ang numero sa hindi technical.',
+  'team.me3': 'Data mo', 'team.me3p': 'Walang confidential o customer data sa sessions. Gawa-gawa o nilinis na halimbawa lang.',
+  'team.form': 'Alin ang bagay sa team mo?',
+  'team.msg': 'Ikuwento ang team mo (puwedeng laktawan)',
+
   'skip': 'Pumunta sa nilalaman',
   'nav.projects': 'Mga project',
   'nav.recruiters': 'Para sa recruiters',
@@ -37,7 +89,7 @@ const FIL = {
   'form.lede': 'Iwan ang email mo at ako ang susulat sa iyo.',
   'form.n1': 'Sasagot ako sa email mo.',
   'form.n2': 'Mag-uusap tayo nang 20 minuto kung paano ito ginagawa ngayon.',
-  'form.n3': 'Padadalhan kita ng isang pahina kung ano ang uunahin kong ayusin.',
+  'form.n3': 'Padadalhan kita ng isang pahina tungkol sa isang problema, at ang susunod na hakbang.',
   'form.email': 'Email mo',
   'form.msg': 'Ano ang madalas pumalya? (puwedeng laktawan)',
   'form.send': 'Ipadala',
@@ -123,6 +175,10 @@ if (form) {
   const email = form.elements.email;
   const help = form.querySelector('[aria-live]');
   const button = form.querySelector('button');
+  // A package's own button picks that package in the form.
+  document.querySelectorAll('[data-service]').forEach((link) => link.addEventListener('click', () => {
+    form.elements.service.value = link.dataset.service;
+  }));
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     const valid = email.checkValidity();

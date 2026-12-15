@@ -3,6 +3,7 @@
 Plain HTML, CSS and JavaScript. There is no build step.
 
 - `index.html`: for business owners, with the contact form
+- `ai-for-your-team.html`: the AI Strategy and Team Teaching packages
 - `recruiters.html`: for recruiters
 - `projects/`: project write-ups, in English only
 - `assets/site.js`: Filipino text for the language switch, and the form
