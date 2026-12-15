@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. There is no build step.
 - `ai-for-your-team.html`: the AI Strategy and Team Teaching packages
 - `recruiters.html`: for recruiters
 - `projects/`: project write-ups, in English only
+- `assets/aureon/`: the homepage preview of the Aureon dashboard. Its numbers, `figures.js`, come from the Aureon project's `python/website.py`
 - `assets/site.js`: Filipino text for the language switch, and the form
 - `assets/field.js`: the animated character field
 - `assets/site.css`: page styles; colours and fonts are in `assets/tokens.css`

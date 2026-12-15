@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aureon: where did the profit go?</title>
+<meta name="description" content="An eight-page Tableau dashboard about a made-up online gaming company whose sales rose while its profit disappeared.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/aureon/app.css">
+</head>
+<body data-title="">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="nav">
+  <nav class="container nav__row" aria-label="Main">
+    <a class="nav__mark" href="../index.html"><img src="../assets/icon.svg" width="28" height="28" alt="">Russel King Enriquez</a>
+    <a class="nav__link" href="../index.html#projects" data-i18n="nav.projects">Projects</a>
+    <a class="nav__link" href="../ai-for-your-team.html" data-i18n="nav.team">AI for your team</a>
+    <a class="nav__link" href="../recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
+    <div class="tray" role="group" aria-label="Language / Wika">
+      <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fil" aria-label="Filipino" aria-pressed="false">FIL</button>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<section class="field-host" lang="en">
+    <canvas class="glyphs" aria-hidden="true"></canvas>
+    <div class="container banner">
+      <p data-clear class="only-fil caption" lang="fil" data-i18n="note.english"></p>
+      <h1 data-clear>Sales are up. Where did the profit go?</h1>
+      <p class="lead" data-clear>An eight-page Tableau dashboard for Aureon, a made-up online gaming company.</p>
+    </div>
+  </section>
+
+  <div class="a-wrap" lang="en">
+    <h2>Explore it live</h2>
+    <p>Pick a starting point, or use the dashboard’s own menu. Guide explains the terms on each page, and Reset puts everything back.</p>
+    <div class="abtn"><a class="key" target="dashboard" href="https://public.tableau.com/views/Aureon/Overview?:showVizHome=no&amp;:embed=y">Start here</a><a class="key" target="dashboard" href="https://public.tableau.com/views/Aureon/Acquisition?:showVizHome=no&amp;:embed=y">Wasted ad money</a><a class="key" target="dashboard" href="https://public.tableau.com/views/Aureon/Operations?:showVizHome=no&amp;:embed=y">The payment outage</a><a class="key" target="dashboard" href="https://public.tableau.com/views/Aureon/Risk?:showVizHome=no&amp;:embed=y">Suspicious activity</a></div>
+    <iframe class="adash" name="dashboard" title="Aureon dashboard on Tableau Public" src="https://public.tableau.com/views/Aureon/Overview?:showVizHome=no&amp;:embed=y" loading="lazy" allowfullscreen></iframe>
+    <p><a href="https://public.tableau.com/app/profile/russel.king.enriquez7984/viz/Aureon/Overview" target="_blank" rel="noopener">Open it on Tableau Public</a>, where you can also download the workbook.</p>
+  </div>
+
+  <section class="container section--s" lang="en">
+    <div class="head"><h2>What the data shows</h2><p class="lead">1 September to 30 November 2026, against the 91 days before.</p></div>
+    <div class="rows">
+      <div><h3>Growth that lost money</h3><p>Net revenue rose 17.6% to $913,829. A $60,822 profit became a $13,663 loss.</p></div>
+      <div><h3>Ads that don’t pay back</h3><p>TikTok Ads took 68% of the advertising money and brought 24% of first deposits. Each TikTok sign-up had lost $54.28 after 90 days. Each organic sign-up had earned $15.66.</p></div>
+      <div><h3>A payment provider in trouble</h3><p>Nova failed on 10.0% of its payments, against 2.9% for the others. It began on 7 November.</p></div>
+      <div><h3>Unusual transactions</h3><p>Reviews for unusual transactions went from 543 to 4,675. Vietnam accounts for 77% of them.</p></div>
+      <div><h3>Big customers going quiet</h3><p>961 of the 2,000 biggest depositors have not played for 30 days.</p></div>
+    </div>
+  </section>
+
+  <section class="band" lang="en">
+    <div class="container">
+      <div class="head"><h2>How it’s built</h2></div>
+      <div class="rows">
+        <div><h3>Data</h3><p>Python creates 100,000 customers and 3.4 million events over two years. SQLite stores them.</p></div>
+        <div><h3>Dashboard</h3><p>Tableau reads an extract of that data. Python also writes the workbook file, so every chart can be rebuilt.</p></div>
+        <div><h3>Checks</h3><p>I compared all eight pages with a separate calculation from the database, using the default filters. On the first page I also checked the main filters one at a time. I haven’t tested every combination.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="a-wrap" lang="en">
+    <h2>For Tableau users</h2>
+    <details open><summary>Level of detail calculations</summary><p>How many customers made a first deposit in each month, whichever product is selected:</p><code>{ FIXED [Cohort] : SUM(IF [In scope any Product] AND [Sequence]=1 THEN 1 ELSE 0 END) }</code><p>Profit from the middle customer:</p><code>MEDIAN({ INCLUDE [Customer] : SUM(IF [In now] THEN [Profit] END) })</code><p>Each product’s share of net revenue:</p><code>[Net revenue now]/MIN({ EXCLUDE [Product] : SUM(IF [In now] THEN [NGR] END) })</code></details>
+    <details><summary>Interaction</summary><p>Parameters switch the chart, period, comparison, time step and currency. Filters and Guide open as panels through dynamic zone visibility. Clicking a market filters the page, clicking a customer opens their history, and dragging over campaigns compares that group with the rest.</p></details>
+    <details><summary>Reading the figures</summary><p>“Open” means open on 30 November 2026. Exchange rates are fixed examples. Advertising is counted once per customer, on the day they signed up, and belongs to the first channel that brought them.</p></details>
+    <div class="abtn"><a class="key key--primary" href="../index.html#contact">Talk about a report</a></div>
+  </div>
+</main>
+<div class="divider" aria-hidden="true"><canvas class="glyphs"></canvas></div>
+<footer class="foot">
+  <div class="container foot__row">
+    <p class="foot__name">Russel King Enriquez</p>
+    <p class="foot__links"><a href="mailto:kingenriquez01@gmail.com">kingenriquez01@gmail.com</a><a href="https://www.linkedin.com/in/russel-king-enriquez-3507b7225">LinkedIn</a></p>
+    <p class="foot__note" data-i18n="foot.place">Cavite, Philippines. Projects here use sample or made-up data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+<script src="../assets/field.js"></script>
+</body>
+</html>

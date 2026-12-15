@@ -1,6 +1,16 @@
 // Language switch and the contact form. The English text lives in the HTML;
 // only the site's own text has a Filipino version. Project write-ups stay in English.
 const FIL = {
+  'au.title':'Saan napunta ang kita?',
+  'au.intro': 'Gawa-gawang online gaming company ang Aureon. Sa loob ng tatlong buwan, tumaas ng 17.6% ang net revenue nito, pero ang dating kita na $60,822 ay naging lugi na $13,663. Tingnan sa dashboard kung bakit. Gumagawa ako ng mga ganitong report para sa mga may negosyo.',
+  'au.case': 'Buksan ang buong dashboard',
+  'au.ask':'Pag-usapan ang ulat na kailangan mo',
+  'au.note': 'Maliit na web preview ng Tableau dashboard ko. Gawa-gawa ang lahat ng datos, at nasa English ang dashboard.',
+  'au.alert':'Alamin agad kapag pumalya ang bayaran.',
+  'au.demo':'Subukan ang aberya sa Nova. Kapag tatlong bayad ang pumalya, may lalabas na alerto. Suriin ang mga transaksyon at ibalik ang serbisyo. Sa browser mo lang ito tumatakbo.',
+  'au.ind':'Parehong tanong sa iba’t ibang negosyo.',
+  'au.indtext':'Puwedeng ihambing ng online store ang gastos sa pagkuha ng customer at mga kasunod na order. Puwedeng bantayan ng e-wallet ang mga naantalang withdrawal at sukatin ng subscription service ang bisa ng programa nito.',
+  'au.other':'Iba pang ulat',
   'nav.team': 'AI para sa team mo',
   'ways.h2': 'Dalawa pang paraan para magsimula',
   'ways.lede': 'Para sa team na gustong gumamit ng AI pero kailangan muna ng plano o practice.',

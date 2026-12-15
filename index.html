@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/aureon/app.css">
 </head>
 <body data-title="home.title">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -26,7 +27,8 @@
   </nav>
 </header>
 <main id="main">
-<section class="field-host">
+<!-- cobalt opening -->
+  <section class="field-host">
     <canvas class="glyphs" aria-hidden="true"></canvas>
     <div class="container hero">
       <div class="hero__text" data-clear>
@@ -65,43 +67,22 @@
     </ul>
   </section>
 
-  <section class="container section--l" id="projects">
-    <p class="only-fil caption" data-i18n="note.english"></p>
-    <div class="split">
-      <div class="stack" lang="en">
-        <h2>The total hid one bad region</h2>
-        <p class="lead">Orders from the West came back 3.8 times as often as the rest. The overall rate looked ordinary.</p>
-        <a class="key" href="projects/ops-kpi.html" data-i18n="open.ops">Open the Ops KPI project</a>
-      </div>
-      <div class="cut panel">
-        <table>
-          <caption>Returns by region</caption>
-          <thead><tr><th scope="col">Region</th><th scope="col" class="num">Orders</th><th scope="col" class="num drop-s">Sales</th><th scope="col" class="num">Returned</th></tr></thead>
-          <tbody>
-            <tr class="is-key"><th scope="row">West</th><td class="num">1,635</td><td class="num drop-s">$739,814</td><td class="num">11.6%</td></tr>
-            <tr><th scope="row">Central</th><td class="num">1,179</td><td class="num drop-s">$503,171</td><td class="num">3.3%</td></tr>
-            <tr><th scope="row">East</th><td class="num">1,475</td><td class="num drop-s">$691,828</td><td class="num">3.0%</td></tr>
-            <tr><th scope="row">South</th><td class="num">822</td><td class="num drop-s">$391,722</td><td class="num">2.9%</td></tr>
-          </tbody>
-        </table>
-        <p class="caption">Sample retail data, 2023 to 2026.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="container split split--wide">
-      <figure>
-        <div class="cut frame"><img class="pic" src="assets/img/harbor-pine-summary.png" width="918" height="512" loading="lazy" alt="Power BI summary page: 2,413 depositors, 21.6 percent day-7 retention, and monthly deposits rising to about one million dollars in November while income falls."></div>
-        <figcaption>Power BI report. The company and its data are made up, modelled on an online gaming company.</figcaption>
-      </figure>
-      <div class="stack" lang="en">
-        <h2>Deposits rose while income fell</h2>
-        <p class="lead">November had the year’s highest deposits. Income still dropped 45% from October.</p>
-        <a class="key" href="projects/harbor-pine.html" data-i18n="open.harbor">Open the Harbor &amp; Pine project</a>
-      </div>
-    </div>
-  </section>
+<!-- aureon -->
+  <div class="a-wrap" id="projects">
+    <h2 data-i18n="au.title">Where did the profit go?</h2>
+    <p data-i18n="au.intro">Aureon is a made-up online gaming company. In three months its net revenue rose 17.6%, and a $60,822 profit became a $13,663 loss. Look through the dashboard to find out why. I build reports like this for business owners.</p>
+    <div class="abtn"><a class="key key--primary" href="projects/aureon.html" data-i18n="au.case">Open the full dashboard</a><a class="key" href="#contact" data-i18n="au.ask">Talk about a report</a></div>
+    <div id="aureon"></div>
+    <p><small data-i18n="au.note">A small web preview of my Tableau dashboard. All data is made up.</small></p>
+    <section class="a-split">
+      <div><h2 data-i18n="au.alert">Catch a payment outage in seconds.</h2><p data-i18n="au.demo">Simulate a provider failure. Three failed Nova payments open an incident. Acknowledge it, inspect the transactions and restore service. This demo runs only in your browser.</p></div>
+      <div id="pulse"></div>
+    </section>
+    <h2 data-i18n="au.ind">The same questions cross industries.</h2>
+    <p data-i18n="au.indtext">An online store can compare acquisition costs against repeat orders. A wallet provider can monitor delayed withdrawals. A subscription business can test whether retention programs pay for themselves.</p>
+    <h3 data-i18n="au.other">More reporting projects</h3>
+    <div class="abtn"><a class="key" href="projects/ops-kpi.html">Ops KPI, in BigQuery</a><a class="key" href="projects/harbor-pine.html">Harbor &amp; Pine, in Power BI</a></div>
+  </div>
 
   <section class="container section">
     <div class="head"><h2 data-i18n="ways.h2">Two other ways to start</h2><p class="lead" data-i18n="ways.lede">For when your team wants to use AI and needs a plan or practice first.</p></div>
@@ -178,6 +159,7 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script src="assets/aureon/figures.js"></script><script src="assets/aureon/app.js"></script>
 <script src="assets/field.js"></script>
 </body>
 </html>

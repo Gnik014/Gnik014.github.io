@@ -51,6 +51,7 @@ html:not(.js) .tray { display: none; }
 .section { padding-top: var(--section-gap); }
 .section--s { padding-top: var(--section-gap-s); }
 .section--l { padding-top: var(--section-gap-l); }
+.section + .a-wrap { margin-top: var(--section-gap-l); }
 .band { margin-top: var(--section-gap); padding-block: var(--section-gap-s); background: var(--color-paper-3); border-block: var(--rule-hair) solid var(--color-rule-2); }
 .head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl) var(--space-3xl); align-items: center; }
