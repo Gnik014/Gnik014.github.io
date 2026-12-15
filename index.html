@@ -8,44 +8,60 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body data-title="home.title">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="nav">
   <nav class="container nav__row" aria-label="Main">
-    <a class="nav__mark" href="index.html">Russel King Enriquez</a>
+    <a class="nav__mark" href="index.html"><img src="assets/icon.svg" width="28" height="28" alt="">Russel King Enriquez</a>
     <a class="nav__link" href="index.html#projects" data-i18n="nav.projects">Projects</a>
     <a class="nav__link" href="recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
-    <select class="lang" name="lang" aria-label="Language / Wika" autocomplete="off">
-      <option value="en" lang="en">English</option>
-      <option value="fil" lang="fil">Filipino</option>
-    </select>
+    <div class="tray" role="group" aria-label="Language / Wika">
+      <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fil" aria-label="Filipino" aria-pressed="false">FIL</button>
+    </div>
   </nav>
 </header>
 <main id="main">
-<section class="container ledge">
-    <figure class="chart">
-      <svg class="broad" viewBox="0 0 1312 400" role="img" aria-label="Line chart of monthly profit margin in 2026. It falls to 2.6 percent in April and peaks at 24.7 percent in March."><line class="axis" x1="46" x2="1298" y1="366.0" y2="366.0"/><text x="38" y="371.0" text-anchor="end">0%</text><line class="grid" x1="46" x2="1298" y1="248.7" y2="248.7"/><text x="38" y="253.7" text-anchor="end">10%</text><line class="grid" x1="46" x2="1298" y1="131.3" y2="131.3"/><text x="38" y="136.3" text-anchor="end">20%</text><line class="grid" x1="46" x2="1298" y1="14.0" y2="14.0"/><text x="38" y="19.0" text-anchor="end">30%</text><text class="word" x="46.0" y="392" text-anchor="middle">Jan</text><text class="word" x="159.8" y="392" text-anchor="middle">Feb</text><text class="word" x="273.6" y="392" text-anchor="middle">Mar</text><text class="word" x="387.5" y="392" text-anchor="middle">Apr</text><text class="word" x="501.3" y="392" text-anchor="middle">May</text><text class="word" x="615.1" y="392" text-anchor="middle">Jun</text><text class="word" x="728.9" y="392" text-anchor="middle">Jul</text><text class="word" x="842.7" y="392" text-anchor="middle">Aug</text><text class="word" x="956.5" y="392" text-anchor="middle">Sep</text><text class="word" x="1070.4" y="392" text-anchor="middle">Oct</text><text class="word" x="1184.2" y="392" text-anchor="middle">Nov</text><text class="word" x="1298.0" y="392" text-anchor="middle">Dec</text><path class="series" d="M46.0 174.3L159.8 272.7L273.6 75.9L387.5 335.5L501.3 202.3L615.1 183.6L728.9 187.2L842.7 192.4L956.5 218.8L1070.4 216.0L1184.2 270.0L1298.0 246.8"/><line class="lead-line" x1="387.5" x2="387.5" y1="50" y2="327.5"/><circle class="mark" cx="387.5" cy="335.5" r="6"/><text class="strong" x="397.5" y="54" text-anchor="start">2.6%</text><text class="word" x="397.5" y="76" data-i18n="home.mark">April: $958 profit on $36,779 of sales</text></svg><svg class="narrow" viewBox="0 0 343 250" role="img" aria-label="Line chart of monthly profit margin in 2026. It falls to 2.6 percent in April and peaks at 24.7 percent in March."><line class="axis" x1="46" x2="329" y1="216.0" y2="216.0"/><text x="38" y="221.0" text-anchor="end">0%</text><line class="grid" x1="46" x2="329" y1="148.7" y2="148.7"/><text x="38" y="153.7" text-anchor="end">10%</text><line class="grid" x1="46" x2="329" y1="81.3" y2="81.3"/><text x="38" y="86.3" text-anchor="end">20%</text><line class="grid" x1="46" x2="329" y1="14.0" y2="14.0"/><text x="38" y="19.0" text-anchor="end">30%</text><text class="word" x="46.0" y="242" text-anchor="middle">Jan</text><text class="word" x="123.2" y="242" text-anchor="middle">Apr</text><text class="word" x="200.4" y="242" text-anchor="middle">Jul</text><text class="word" x="277.5" y="242" text-anchor="middle">Oct</text><text class="word" x="329.0" y="242" text-anchor="middle">Dec</text><path class="series" d="M46.0 106.0L71.7 162.5L97.5 49.5L123.2 198.5L148.9 122.1L174.6 111.3L200.4 113.4L226.1 116.4L251.8 131.5L277.5 129.9L303.3 160.9L329.0 147.6"/><line class="lead-line" x1="123.2" x2="123.2" y1="50" y2="190.5"/><circle class="mark" cx="123.2" cy="198.5" r="6"/><text class="strong" x="133.2" y="54" text-anchor="start">2.6%</text><text class="word" x="133.2" y="76">April</text></svg>
-      <figcaption data-i18n="home.chart">Profit margin by month, 2026. Sample retail data from my Ops KPI project.</figcaption>
-    </figure>
-    <div class="ledge__foot">
-      <h1 data-i18n="home.h1">Catch the bad month while it’s happening.</h1>
-      <div>
+<section class="field-host">
+    <canvas class="glyphs" aria-hidden="true"></canvas>
+    <div class="container hero">
+      <div class="hero__text" data-clear>
+        <h1 data-i18n="home.h1">Catch the bad month while it’s happening.</h1>
         <p class="lead" data-i18n="home.lede">I automate reports and alerts for small, owner‑led businesses.</p>
-        <p class="actions"><a class="btn" href="#contact" data-i18n="home.cta">Tell me about a late report</a><a class="textlink" href="#projects" data-i18n="home.see">See the projects</a></p>
+        <p class="actions"><a class="key key--primary" href="#contact" data-i18n="home.cta">Tell me about a late report</a><a class="key" href="#projects" data-i18n="home.see">See the projects</a></p>
       </div>
+      <ol class="lanes" aria-label="Profit margin by month, January to June 2026"><li class="cut" data-clear data-raw="2026-01,71,44259,7232"><span data-i18n="m.1">Jan</span><b>16.3%</b></li><li class="cut is-low" data-clear data-raw="2026-02,53,20301,1614"><span data-i18n="m.2">Feb</span><b>7.9%</b><em data-i18n="lane.low">Alert: margin halved</em></li><li class="cut" data-clear data-raw="2026-03,121,60728,15013"><span data-i18n="m.3">Mar</span><b>24.7%</b></li><li class="cut is-low" data-clear data-raw="2026-04,117,36779,958"><span data-i18n="m.4">Apr</span><b>2.6%</b><em data-i18n="lane.low">Alert: margin halved</em></li><li class="cut" data-clear data-raw="2026-05,121,45155,6300"><span data-i18n="m.5">May</span><b>14.0%</b></li><li class="cut" data-clear data-raw="2026-06,134,53056,8247"><span data-i18n="m.6">Jun</span><b>15.5%</b></li></ol>
+    </div>
+  </section>
+
+  <section class="container section--s">
+    <div class="head"><h2 data-i18n="demo.h2">Pick a month, see the alert</h2><p class="lead" data-i18n="demo.lede">The rule: warn me when profit margin halves from the month before.</p></div>
+    <div class="cut demo">
+      <div class="demo__grid">
+        <div class="months" role="group" aria-label="Month"><button type="button" aria-pressed="false" aria-label="Jan, 16.3%" data-margin="16.3" data-sales="44259" data-profit="7232"><i style="--h: 62.8%"></i><span data-i18n="m.1">Jan</span></button><button type="button" aria-pressed="false" aria-label="Feb, 7.9%" data-margin="7.9" data-sales="20301" data-profit="1614" data-low><i style="--h: 30.6%"></i><span data-i18n="m.2">Feb</span></button><button type="button" aria-pressed="false" aria-label="Mar, 24.7%" data-margin="24.7" data-sales="60728" data-profit="15013"><i style="--h: 95.1%"></i><span data-i18n="m.3">Mar</span></button><button type="button" aria-pressed="true" aria-label="Apr, 2.6%" data-margin="2.6" data-sales="36779" data-profit="958" data-low><i style="--h: 10.0%"></i><span data-i18n="m.4">Apr</span></button><button type="button" aria-pressed="false" aria-label="May, 14.0%" data-margin="14.0" data-sales="45155" data-profit="6300"><i style="--h: 53.7%"></i><span data-i18n="m.5">May</span></button><button type="button" aria-pressed="false" aria-label="Jun, 15.5%" data-margin="15.5" data-sales="53056" data-profit="8247"><i style="--h: 59.8%"></i><span data-i18n="m.6">Jun</span></button><button type="button" aria-pressed="false" aria-label="Jul, 15.2%" data-margin="15.2" data-sales="45989" data-profit="7007"><i style="--h: 58.6%"></i><span data-i18n="m.7">Jul</span></button><button type="button" aria-pressed="false" aria-label="Aug, 14.8%" data-margin="14.8" data-sales="64130" data-profit="9488"><i style="--h: 56.9%"></i><span data-i18n="m.8">Aug</span></button><button type="button" aria-pressed="false" aria-label="Sep, 12.5%" data-margin="12.5" data-sales="88065" data-profit="11051"><i style="--h: 48.3%"></i><span data-i18n="m.9">Sep</span></button><button type="button" aria-pressed="false" aria-label="Oct, 12.8%" data-margin="12.8" data-sales="83475" data-profit="10671"><i style="--h: 49.2%"></i><span data-i18n="m.10">Oct</span></button><button type="button" aria-pressed="false" aria-label="Nov, 8.2%" data-margin="8.2" data-sales="118455" data-profit="9692"><i style="--h: 31.5%"></i><span data-i18n="m.11">Nov</span></button><button type="button" aria-pressed="false" aria-label="Dec, 10.2%" data-margin="10.2" data-sales="85175" data-profit="8656"><i style="--h: 39.1%"></i><span data-i18n="m.12">Dec</span></button></div>
+        <div class="readout" aria-live="polite">
+          <p class="readout__fig" data-out="margin">2.6%</p>
+          <p class="readout__state" data-out="state">Alert sent: margin fell by more than half</p>
+          <dl>
+            <div><dt data-i18n="demo.sales">Sales</dt><dd data-out="sales">$36,779</dd></div>
+            <div><dt data-i18n="demo.profit">Profit</dt><dd data-out="profit">$958</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="caption" data-i18n="demo.note">A demonstration on sample retail data from my Ops KPI project, 2026.</p>
     </div>
   </section>
 
   <section class="container section">
     <div class="head"><h2 data-i18n="fix.h2">Where small companies lose money</h2></div>
-    <div class="rows">
-      <div><h3 data-i18n="fix.1">Reports that are always late</h3><p data-i18n="fix.1p">They build and send themselves, on the day you choose.</p></div>
-      <div><h3 data-i18n="fix.2">Numbers that don’t match</h3><p data-i18n="fix.2p">Checks run before the report goes out, and mistakes get flagged.</p></div>
-      <div><h3 data-i18n="fix.3">Follow-ups nobody remembers</h3><p data-i18n="fix.3p">The right person gets an alert before the customer is lost.</p></div>
-    </div>
+    <ul class="joins">
+      <li><h3 class="cut" data-i18n="fix.1">Reports that are always late</h3><span aria-hidden="true"></span><p class="cut" data-i18n="fix.1p">They build and send themselves, on the day you choose.</p></li>
+      <li><h3 class="cut" data-i18n="fix.2">Numbers that don’t match</h3><span aria-hidden="true"></span><p class="cut" data-i18n="fix.2p">Checks run before the report goes out, and mistakes get flagged.</p></li>
+      <li><h3 class="cut" data-i18n="fix.3">Follow-ups nobody remembers</h3><span aria-hidden="true"></span><p class="cut" data-i18n="fix.3p">The right person gets an alert before the customer is lost.</p></li>
+    </ul>
   </section>
 
   <section class="container section--l" id="projects">
@@ -54,9 +70,9 @@
       <div class="stack" lang="en">
         <h2>The total hid one bad region</h2>
         <p class="lead">Orders from the West came back 3.8 times as often as the rest. The overall rate looked ordinary.</p>
-        <a class="textlink" href="projects/ops-kpi.html" data-i18n="open.ops">Open the Ops KPI project</a>
+        <a class="key" href="projects/ops-kpi.html" data-i18n="open.ops">Open the Ops KPI project</a>
       </div>
-      <div class="sheet">
+      <div class="cut panel">
         <table>
           <caption>Returns by region</caption>
           <thead><tr><th scope="col">Region</th><th scope="col" class="num">Orders</th><th scope="col" class="num drop-s">Sales</th><th scope="col" class="num">Returned</th></tr></thead>
@@ -75,13 +91,13 @@
   <section class="band">
     <div class="container split split--wide">
       <figure>
-        <div class="shot"><img src="assets/img/harbor-pine-summary.png" width="918" height="512" loading="lazy" alt="Power BI summary page: 2,413 depositors, 21.6 percent day-7 retention, and monthly deposits rising to about one million dollars in November while income falls."></div>
+        <div class="cut frame"><img class="pic" src="assets/img/harbor-pine-summary.png" width="918" height="512" loading="lazy" alt="Power BI summary page: 2,413 depositors, 21.6 percent day-7 retention, and monthly deposits rising to about one million dollars in November while income falls."></div>
         <figcaption>Power BI report. The company and its data are made up, modelled on an online gaming company.</figcaption>
       </figure>
       <div class="stack" lang="en">
         <h2>Deposits rose while income fell</h2>
         <p class="lead">November had the year’s highest deposits. Income still dropped 45% from October.</p>
-        <a class="textlink" href="projects/harbor-pine.html" data-i18n="open.harbor">Open the Harbor &amp; Pine project</a>
+        <a class="key" href="projects/harbor-pine.html" data-i18n="open.harbor">Open the Harbor &amp; Pine project</a>
       </div>
     </div>
   </section>
@@ -90,16 +106,16 @@
     <div class="head"><h2 data-i18n="side.h2">Two side projects</h2></div>
     <div class="pair">
       <article lang="en">
-        <img src="assets/img/skyward-town.jpg" width="1600" height="948" loading="lazy" alt="The town in Skyward Tower: timbered houses and a round stone tower seen from above.">
+        <div class="cut frame"><img class="pic" src="assets/img/skyward-town.jpg" width="1600" height="948" loading="lazy" alt="The town in Skyward Tower: timbered houses and a round stone tower seen from above."></div>
         <h3>Skyward Tower</h3>
         <p>A 3D climbing game I’m building solo in Unity. 45 of its 65 systems are built.</p>
-        <a class="textlink" href="projects/side-projects.html#skyward" data-i18n="open.skyward">About Skyward Tower</a>
+        <a class="key" href="projects/side-projects.html#skyward" data-i18n="open.skyward">About Skyward Tower</a>
       </article>
       <article lang="en">
-        <img src="assets/img/shorts-covers.jpg" width="1600" height="948" loading="lazy" alt="Three vertical video covers: Taking exit two, He ran to him, and Their rent went up.">
+        <div class="cut frame"><img class="pic" src="assets/img/shorts-covers.jpg" width="1600" height="948" loading="lazy" alt="Three vertical video covers: Taking exit two, He ran to him, and Their rent went up."></div>
         <h3>Shorts Bot Creator</h3>
         <p>Six AI agents turn a story idea into a finished short video.</p>
-        <a class="textlink" href="projects/side-projects.html#shorts" data-i18n="open.shorts">About Shorts Bot Creator</a>
+        <a class="key" href="projects/side-projects.html#shorts" data-i18n="open.shorts">About Shorts Bot Creator</a>
       </article>
     </div>
   </section>
@@ -115,18 +131,18 @@
           <li><span data-i18n="form.n3">I send you one page on what I’d fix first.</span></li>
         </ol>
       </div>
-      <form class="form" data-endpoint="" novalidate>
-        <div class="field">
+      <form class="form cut" data-endpoint="" novalidate>
+        <div class="input">
           <label for="email" data-i18n="form.email">Your email</label>
           <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="form-help">
         </div>
-        <div class="field">
+        <div class="input">
           <label for="message" data-i18n="form.msg">What keeps going wrong? (optional)</label>
           <textarea id="message" name="message" rows="4" maxlength="2000"></textarea>
         </div>
         <div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
         <div class="form__foot">
-          <button class="btn" type="submit" data-i18n="form.send">Send</button>
+          <button class="key key--primary" type="submit" data-i18n="form.send">Send</button>
           <p data-i18n="form.privacy">I only use your email to reply to you.</p>
         </div>
         <p class="form__help" id="form-help" aria-live="polite"></p>
@@ -135,6 +151,7 @@
     </div>
   </section>
 </main>
+<div class="divider" aria-hidden="true"><canvas class="glyphs"></canvas></div>
 <footer class="foot">
   <div class="container foot__row">
     <p class="foot__name">Russel King Enriquez</p>
@@ -143,5 +160,6 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script src="assets/field.js"></script>
 </body>
 </html>

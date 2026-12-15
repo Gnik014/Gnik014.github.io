@@ -8,32 +8,35 @@
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body data-title="">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="nav">
   <nav class="container nav__row" aria-label="Main">
-    <a class="nav__mark" href="../index.html">Russel King Enriquez</a>
+    <a class="nav__mark" href="../index.html"><img src="../assets/icon.svg" width="28" height="28" alt="">Russel King Enriquez</a>
     <a class="nav__link" href="../index.html#projects" data-i18n="nav.projects">Projects</a>
     <a class="nav__link" href="../recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
-    <select class="lang" name="lang" aria-label="Language / Wika" autocomplete="off">
-      <option value="en" lang="en">English</option>
-      <option value="fil" lang="fil">Filipino</option>
-    </select>
+    <div class="tray" role="group" aria-label="Language / Wika">
+      <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fil" aria-label="Filipino" aria-pressed="false">FIL</button>
+    </div>
   </nav>
 </header>
 <main id="main">
-<section class="container banner" lang="en">
-    <p class="only-fil caption" lang="fil" data-i18n="note.english"></p>
-    <h1>Built in my own time.</h1>
-    <p class="lead">One game and one video pipeline, both made with AI tools.</p>
+<section class="field-host" lang="en">
+    <canvas class="glyphs" aria-hidden="true"></canvas>
+    <div class="container banner">
+      <p data-clear class="only-fil caption" lang="fil" data-i18n="note.english"></p>
+      <h1 data-clear>Built in my own time.</h1>
+      <p class="lead" data-clear>One game and one video pipeline, both made with AI tools.</p>
+    </div>
   </section>
 
-  <section class="container section--s wide-shot" id="skyward" lang="en">
+  <section class="container section--s" id="skyward" lang="en">
     <div class="split split--wide">
-      <img src="../assets/img/skyward-town.jpg" width="1600" height="948" fetchpriority="high" alt="The town in Skyward Tower: timbered houses and a round stone tower seen from above.">
+      <div class="cut frame"><img class="pic" src="../assets/img/skyward-town.jpg" width="1600" height="948" fetchpriority="high" alt="The town in Skyward Tower: timbered houses and a round stone tower seen from above."></div>
       <div class="stack">
         <h2>Skyward Tower</h2>
         <p class="lead">Climb a floor, beat its boss, and only then keep what you found.</p>
@@ -48,7 +51,7 @@
       <h2>45 of 65 systems built</h2>
       <p class="lead">Combat, loot and the town already work. Game balance is still in design.</p>
     </div>
-    <div class="sheet">
+    <div class="cut panel">
       <table>
         <caption>Where the game stands</caption>
         <thead><tr><th scope="col">Status</th><th scope="col" class="num">Systems</th></tr></thead>
@@ -69,8 +72,8 @@
         <p class="lead">Give it a story idea and it returns a finished vertical video.</p>
         <p>Two reviewer agents send each video back until it passes. Ten have been published.</p>
       </div>
-      <figure class="wide-shot">
-        <img src="../assets/img/shorts-covers.jpg" width="1600" height="948" loading="lazy" alt="Three vertical video covers: Taking exit two, He ran to him, and Their rent went up.">
+      <figure>
+        <div class="cut frame"><img class="pic" src="../assets/img/shorts-covers.jpg" width="1600" height="948" loading="lazy" alt="Three vertical video covers: Taking exit two, He ran to him, and Their rent went up."></div>
         <figcaption>Covers made by the pipeline.</figcaption>
       </figure>
     </div>
@@ -78,15 +81,16 @@
 
   <section class="container section--s" lang="en">
     <div class="head"><h2>Six agents, one video</h2></div>
-    <div class="rows">
-      <div><h3>Brain</h3><p>Keeps the idea list and suggests the next story.</p></div>
-      <div><h3>Storyteller</h3><p>Writes the narration and the scenes.</p></div>
-      <div><h3>Video creator</h3><p>Renders the scenes, voice and music.</p></div>
-      <div><h3>Editor and audience</h3><p>Two agents review it and ask for fixes.</p></div>
-      <div><h3>Account manager</h3><p>Writes the title, description and cover.</p></div>
-    </div>
+    <ol class="flow">
+      <li class="cut"><h3>Brain</h3><p>Keeps the idea list and suggests the next story.</p></li>
+      <li class="cut"><h3>Storyteller</h3><p>Writes the narration and the scenes.</p></li>
+      <li class="cut"><h3>Video creator</h3><p>Renders the scenes, voice and music.</p></li>
+      <li class="cut"><h3>Editor and audience</h3><p>Two agents review it and ask for fixes.</p></li>
+      <li class="cut"><h3>Account manager</h3><p>Writes the title, description and cover.</p></li>
+    </ol>
   </section>
 </main>
+<div class="divider" aria-hidden="true"><canvas class="glyphs"></canvas></div>
 <footer class="foot">
   <div class="container foot__row">
     <p class="foot__name">Russel King Enriquez</p>
@@ -95,5 +99,6 @@
   </div>
 </footer>
 <script src="../assets/site.js"></script>
+<script src="../assets/field.js"></script>
 </body>
 </html>

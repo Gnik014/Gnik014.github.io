@@ -8,42 +8,44 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body data-title="rec.title">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="nav">
   <nav class="container nav__row" aria-label="Main">
-    <a class="nav__mark" href="index.html">Russel King Enriquez</a>
+    <a class="nav__mark" href="index.html"><img src="assets/icon.svg" width="28" height="28" alt="">Russel King Enriquez</a>
     <a class="nav__link" href="index.html#projects" data-i18n="nav.projects">Projects</a>
     <a class="nav__link" href="recruiters.html" aria-current="page" data-i18n="nav.recruiters">For recruiters</a>
-    <select class="lang" name="lang" aria-label="Language / Wika" autocomplete="off">
-      <option value="en" lang="en">English</option>
-      <option value="fil" lang="fil">Filipino</option>
-    </select>
+    <div class="tray" role="group" aria-label="Language / Wika">
+      <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fil" aria-label="Filipino" aria-pressed="false">FIL</button>
+    </div>
   </nav>
 </header>
 <main id="main">
-<section class="container hero-index">
-    <div class="stack">
-      <h1 data-i18n="rec.h1">Data analyst who builds the automation.</h1>
-      <p class="lead" data-i18n="rec.lede">BI, data pipelines and AI tools. Working in data since 2017.</p>
-      <p class="actions"><a class="btn" href="mailto:kingenriquez01@gmail.com" data-i18n="rec.email">Email me</a><a class="textlink" href="https://gnik014.github.io/portfolio-russel-enriquez/" data-i18n="rec.portfolio">Full portfolio</a></p>
+<section class="field-host">
+    <canvas class="glyphs" aria-hidden="true"></canvas>
+    <div class="container banner">
+      <h1 data-clear data-i18n="rec.h1">Data analyst who builds the automation.</h1>
+      <p class="lead" data-clear data-i18n="rec.lede">BI, data pipelines and AI tools. Working in data since 2017.</p>
+      <p class="actions" data-clear><a class="key key--primary" href="mailto:kingenriquez01@gmail.com" data-i18n="rec.email">Email me</a><a class="key" href="https://gnik014.github.io/portfolio-russel-enriquez/" data-i18n="rec.portfolio">Full portfolio</a></p>
     </div>
-    <div class="sheet">
-      <table>
-        <caption data-i18n="rec.table">Experience</caption>
-        <thead><tr><th scope="col" data-i18n="rec.years">Years</th><th scope="col" data-i18n="rec.role">Role</th><th scope="col" data-i18n="rec.where">Where</th></tr></thead>
-        <tbody>
-          <tr><td class="years" data-i18n="rec.now">2025 to now</td><th scope="row">Data Analyst, Data Engineer</th><td>KMC MAG Solutions</td></tr>
-          <tr><td class="years">2020 to 2025</td><th scope="row">Assistant Manager, BI</th><td>CoreX Design</td></tr>
-          <tr><td class="years">2018 to 2020</td><th scope="row">Supervisor, BI</th><td>Bigcat Software Solutions</td></tr>
-          <tr><td class="years">2017 to 2018</td><th scope="row">Senior Data Analyst, BI</th><td>Bigcat Software Solutions</td></tr>
-          <tr><td class="years">2012 to 2017</td><th scope="row">Operations Analyst</th><td>Shang Software Solutions</td></tr>
-          <tr><td class="years">2008 to 2012</td><th scope="row">B.S. Computer Science</th><td>Pamantasan ng Lungsod ng Muntinlupa</td></tr>
-        </tbody>
-      </table>
+  </section>
+
+  <section class="container section--s">
+    <div class="cut panel">
+      <div class="head"><h2 data-i18n="rec.table">Experience</h2></div>
+      <ol class="career">
+        <li class="is-now"><div><h3>Data Analyst, Data Engineer</h3><p><span>KMC MAG Solutions</span>, <span data-i18n="rec.now">2025 to now</span></p></div><div class="span" aria-hidden="true"><i style="--l: 87.5%; --w: 7.3%"></i></div></li>
+        <li><div><h3>Assistant Manager, BI</h3><p><span>CoreX Design</span>, <span>2020 to 2025</span></p></div><div class="span" aria-hidden="true"><i style="--l: 63.0%; --w: 24.5%"></i></div></li>
+        <li><div><h3>Supervisor, BI</h3><p><span>Bigcat Software Solutions</span>, <span>2018 to 2020</span></p></div><div class="span" aria-hidden="true"><i style="--l: 52.5%; --w: 10.5%"></i></div></li>
+        <li><div><h3>Senior Data Analyst, BI</h3><p><span>Bigcat Software Solutions</span>, <span>2017 to 2018</span></p></div><div class="span" aria-hidden="true"><i style="--l: 47.3%; --w: 5.2%"></i></div></li>
+        <li><div><h3>Operations Analyst</h3><p><span>Shang Software Solutions</span>, <span>2012 to 2017</span></p></div><div class="span" aria-hidden="true"><i style="--l: 23.0%; --w: 24.3%"></i></div></li>
+        <li><div><h3>B.S. Computer Science</h3><p><span>Pamantasan ng Lungsod ng Muntinlupa</span>, <span>2008 to 2012</span></p></div><div class="span" aria-hidden="true"><i style="--l: 0.0%; --w: 20.0%"></i></div></li>
+      </ol>
+      <div class="ruler" aria-hidden="true"><p><span>2008</span><span>2012</span><span>2016</span><span>2020</span><span>2024</span></p></div>
     </div>
   </section>
 
@@ -93,6 +95,7 @@
     </div>
   </section>
 </main>
+<div class="divider" aria-hidden="true"><canvas class="glyphs"></canvas></div>
 <footer class="foot">
   <div class="container foot__row">
     <p class="foot__name">Russel King Enriquez</p>
@@ -101,5 +104,6 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script src="assets/field.js"></script>
 </body>
 </html>

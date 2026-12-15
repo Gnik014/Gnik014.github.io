@@ -6,6 +6,7 @@ Plain HTML, CSS and JavaScript. There is no build step.
 - `recruiters.html`: for recruiters
 - `projects/`: project write-ups, in English only
 - `assets/site.js`: Filipino text for the language switch, and the form
+- `assets/field.js`: the animated character field
 - `assets/site.css`: page styles; colours and fonts are in `assets/tokens.css`
 
 To preview it, run `python -m http.server` in this folder and open http://localhost:8000.

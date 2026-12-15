@@ -4,7 +4,6 @@ const FIL = {
   'skip': 'Pumunta sa nilalaman',
   'nav.projects': 'Mga project',
   'nav.recruiters': 'Para sa recruiters',
-  'nav.lang': 'Wika',
   'note.english': 'Nasa English ang detalye ng mga project.',
 
   'home.title': 'Russel King Enriquez: automated na reports at alerts',
@@ -12,8 +11,15 @@ const FIL = {
   'home.lede': 'Ina-automate ko ang reports at alerts ng maliliit na negosyo.',
   'home.cta': 'Ikuwento ang late na report',
   'home.see': 'Tingnan ang mga project',
-  'home.chart': 'Profit margin bawat buwan, 2026. Sample retail data mula sa Ops KPI project ko.',
-  'home.mark': 'Abril: $958 ang kita sa $36,779 na benta',
+  'lane.low': 'Alert: nangalahati ang margin',
+  'demo.h2': 'Pumili ng buwan, tingnan ang alert',
+  'demo.lede': 'Ang rule: mag-alert kapag nangalahati ang profit margin mula noong nakaraang buwan.',
+  'demo.sales': 'Benta',
+  'demo.profit': 'Kita',
+  'demo.note': 'Demo gamit ang sample retail data mula sa Ops KPI project ko, 2026.',
+  'demo.low': 'May alert: nabawasan ng higit kalahati ang margin',
+  'demo.fine': 'Walang alert: hindi nangalahati ang margin',
+  'm.1': 'Ene', 'm.2': 'Peb', 'm.3': 'Mar', 'm.4': 'Abr', 'm.5': 'May', 'm.6': 'Hun', 'm.7': 'Hul', 'm.8': 'Ago', 'm.9': 'Set', 'm.10': 'Okt', 'm.11': 'Nob', 'm.12': 'Dis',
   'fix.h2': 'Dito nawawalan ng pera ang negosyo',
   'fix.1': 'Mga report na laging late',
   'fix.1p': 'Kusang nabubuo at napapadala, sa araw na pipiliin mo.',
@@ -49,7 +55,6 @@ const FIL = {
   'rec.email': 'Mag-email sa akin',
   'rec.portfolio': 'Buong portfolio',
   'rec.table': 'Karanasan',
-  'rec.years': 'Taon', 'rec.role': 'Posisyon', 'rec.where': 'Saan',
   'rec.now': 'Mula 2025',
   'rec.did': 'Ang ginawa ko sa bawat trabaho',
   'rec.kmc': 'Client reporting, BigQuery pipelines, at internal web apps na ginawa gamit ang AI tools.',
@@ -72,6 +77,8 @@ const nodes = [...document.querySelectorAll('[data-i18n]')];
 const english = new Map(nodes.map((n) => [n, n.textContent]));
 const englishTitle = document.title;
 const strings = {
+  'demo.low': 'Alert sent: margin fell by more than half',
+  'demo.fine': 'No alert: margin did not halve',
   'form.bad': 'That address looks incomplete. Write it as name@example.com.',
   'form.off': 'Nothing was sent: this form is not connected yet. Please email me directly for now.',
   'form.busy': 'Sending…',
@@ -80,21 +87,36 @@ const strings = {
 };
 const t = (key) => (root.lang === 'fil' && FIL[key]) || strings[key];
 
+const months = [...document.querySelectorAll('.months button')];
+const showMonth = (button) => {
+  if (!button) return;
+  const out = (name, text) => { document.querySelector(`[data-out="${name}"]`).textContent = text; };
+  const money = (value) => '$' + Number(value).toLocaleString('en-US');
+  months.forEach((m) => m.setAttribute('aria-pressed', String(m === button)));
+  out('margin', button.dataset.margin + '%');
+  out('state', t('low' in button.dataset ? 'demo.low' : 'demo.fine'));
+  out('sales', money(button.dataset.sales));
+  out('profit', money(button.dataset.profit));
+};
+months.forEach((m) => m.addEventListener('click', () => showMonth(m)));
+
+const keys = [...document.querySelectorAll('[data-lang]')];
 const setLanguage = (lang) => {
   root.lang = lang;
   nodes.forEach((n) => { n.textContent = (lang === 'fil' && FIL[n.dataset.i18n]) || english.get(n); });
   document.title = (lang === 'fil' && FIL[document.body.dataset.title]) || englishTitle;
+  keys.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.lang === lang)));
+  months.forEach((m) => m.setAttribute('aria-label', `${m.querySelector('span').textContent}, ${m.dataset.margin}%`));
+  showMonth(months.find((m) => m.getAttribute('aria-pressed') === 'true'));
 };
 
-const picker = document.querySelector('.lang');
 let saved = 'en';
 try { saved = localStorage.getItem('lang') === 'fil' ? 'fil' : 'en'; } catch {}
-picker.value = saved;
 setLanguage(saved);
-picker.addEventListener('change', () => {
-  setLanguage(picker.value);
-  try { localStorage.setItem('lang', picker.value); } catch {}
-});
+keys.forEach((k) => k.addEventListener('click', () => {
+  setLanguage(k.dataset.lang);
+  try { localStorage.setItem('lang', k.dataset.lang); } catch {}
+}));
 
 const form = document.querySelector('form[data-endpoint]');
 if (form) {
