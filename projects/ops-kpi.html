@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ops KPI: daily retail numbers in BigQuery</title>
+<meta name="description" content="A sample retail dataset modelled day by day in BigQuery, with a check that warns when data stops arriving.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-title="">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="nav">
+  <nav class="container nav__row" aria-label="Main">
+    <a class="nav__mark" href="../index.html">Russel King Enriquez</a>
+    <a class="nav__link" href="../index.html#projects" data-i18n="nav.projects">Projects</a>
+    <a class="nav__link" href="../recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
+    <select class="lang" name="lang" aria-label="Language / Wika" autocomplete="off">
+      <option value="en" lang="en">English</option>
+      <option value="fil" lang="fil">Filipino</option>
+    </select>
+  </nav>
+</header>
+<main id="main">
+<section class="container banner" lang="en">
+    <p class="only-fil caption" lang="fil" data-i18n="note.english"></p>
+    <h1>Daily numbers without the fragile spreadsheet.</h1>
+    <p class="lead">A sample retailer’s orders, turned into daily sales, margin and returns.</p>
+  </section>
+
+  <section class="container section--s" lang="en">
+    <figure class="chart">
+      <svg class="broad" viewBox="0 0 1312 460" role="img" aria-label="Line chart of monthly profit margin from January 2023 to December 2026, from minus 17.3 percent to 27.2 percent."><line class="grid" x1="46" x2="1298" y1="426.0" y2="426.0"/><text x="38" y="431.0" text-anchor="end">-20%</text><line class="grid" x1="46" x2="1298" y1="343.6" y2="343.6"/><text x="38" y="348.6" text-anchor="end">-10%</text><line class="axis" x1="46" x2="1298" y1="261.2" y2="261.2"/><text x="38" y="266.2" text-anchor="end">0%</text><line class="grid" x1="46" x2="1298" y1="178.8" y2="178.8"/><text x="38" y="183.8" text-anchor="end">10%</text><line class="grid" x1="46" x2="1298" y1="96.4" y2="96.4"/><text x="38" y="101.4" text-anchor="end">20%</text><line class="grid" x1="46" x2="1298" y1="14.0" y2="14.0"/><text x="38" y="19.0" text-anchor="end">30%</text><text class="word" x="46.0" y="452" text-anchor="middle">2023</text><text class="word" x="365.7" y="452" text-anchor="middle">2024</text><text class="word" x="685.3" y="452" text-anchor="middle">2025</text><text class="word" x="1005.0" y="452" text-anchor="middle">2026</text><path class="series" d="M46.0 117.1L72.6 104.0L99.3 251.2L125.9 159.6L152.6 161.1L179.2 142.4L205.8 281.6L232.5 96.9L259.1 175.5L285.7 173.0L312.4 163.3L339.0 151.9L365.7 403.6L392.3 67.2L418.9 56.5L445.6 160.3L472.2 133.8L498.9 150.4L525.5 167.0L552.1 141.8L578.8 156.4L605.4 187.3L632.0 125.9L658.7 172.9L685.3 133.6L712.0 81.7L738.6 203.6L765.2 197.7L791.9 135.9L818.5 162.0L845.1 168.0L871.8 201.0L898.4 156.2L925.1 37.3L951.7 219.6L978.3 109.7L1005.0 126.6L1031.6 195.7L1058.3 57.5L1084.9 239.7L1111.5 146.2L1138.2 133.1L1164.8 135.7L1191.4 139.3L1218.1 157.8L1244.7 155.9L1271.4 193.8L1298.0 177.5"/></svg><svg class="narrow" viewBox="0 0 343 280" role="img" aria-label="Line chart of monthly profit margin from January 2023 to December 2026, from minus 17.3 percent to 27.2 percent."><line class="grid" x1="46" x2="329" y1="246.0" y2="246.0"/><text x="38" y="251.0" text-anchor="end">-20%</text><line class="axis" x1="46" x2="329" y1="153.2" y2="153.2"/><text x="38" y="158.2" text-anchor="end">0%</text><line class="grid" x1="46" x2="329" y1="60.4" y2="60.4"/><text x="38" y="65.4" text-anchor="end">20%</text><text class="word" x="52.0" y="272" text-anchor="middle">2023</text><text class="word" x="118.3" y="272" text-anchor="middle">2024</text><text class="word" x="190.5" y="272" text-anchor="middle">2025</text><text class="word" x="262.8" y="272" text-anchor="middle">2026</text><path class="series" d="M46.0 72.0L52.0 64.7L58.0 147.5L64.1 96.0L70.1 96.8L76.1 86.3L82.1 164.7L88.1 60.7L94.2 105.0L100.2 103.5L106.2 98.1L112.2 91.6L118.3 233.4L124.3 44.0L130.3 37.9L136.3 96.4L142.3 81.5L148.4 90.8L154.4 100.2L160.4 85.9L166.4 94.2L172.4 111.6L178.5 77.0L184.5 103.5L190.5 81.3L196.5 52.1L202.6 120.8L208.6 117.5L214.6 82.6L220.6 97.4L226.6 100.7L232.7 119.3L238.7 94.1L244.7 27.1L250.7 129.8L256.7 67.9L262.8 77.4L268.8 116.3L274.8 38.5L280.8 141.1L286.9 88.5L292.9 81.1L298.9 82.5L304.9 84.6L310.9 95.0L317.0 93.9L323.0 115.2L329.0 106.0"/></svg>
+      <figcaption>Profit margin by month. The low is January 2024, at minus 17.3%. Drawn from the project’s daily tables.</figcaption>
+    </figure>
+  </section>
+
+  <section class="container section" lang="en">
+    <div class="split">
+      <div class="stack">
+        <h2>Returns pile up in the West</h2>
+        <p class="lead">The overall return rate looks ordinary. Split by region, one stands out.</p>
+      </div>
+      <div class="sheet">
+        <table>
+          <caption>Returns by region</caption>
+          <thead><tr><th scope="col">Region</th><th scope="col" class="num">Orders</th><th scope="col" class="num drop-s">Sales</th><th scope="col" class="num">Returned</th></tr></thead>
+          <tbody>
+            <tr class="is-key"><th scope="row">West</th><td class="num">1,635</td><td class="num drop-s">$739,814</td><td class="num">11.6%</td></tr>
+            <tr><th scope="row">Central</th><td class="num">1,179</td><td class="num drop-s">$503,171</td><td class="num">3.3%</td></tr>
+            <tr><th scope="row">East</th><td class="num">1,475</td><td class="num drop-s">$691,828</td><td class="num">3.0%</td></tr>
+            <tr><th scope="row">South</th><td class="num">822</td><td class="num drop-s">$391,722</td><td class="num">2.9%</td></tr>
+          </tbody>
+        </table>
+        <p class="caption">Sample retail data, 2023 to 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" lang="en">
+    <div class="container">
+      <div class="head"><h2>The same question, 96% less data</h2><p class="lead">Splitting the orders table by month means a query reads only the months it needs.</p></div>
+      <dl class="bars"><div><dt>One big table</dt><dd class="bar" aria-hidden="true"><i style="--w: 100.0%"></i></dd><dd class="num">646,869</dd></div><div class="is-key"><dt>Split by month</dt><dd class="bar" aria-hidden="true"><i style="--w: 4.3%"></i></dd><dd class="num">27,820</dd></div></dl>
+      <p class="caption">Bytes read by one first-quarter query. Less data read means a smaller bill as tables grow.</p>
+      <div class="rows rows--after">
+      <div><h3>Load</h3><p>10,194 order lines, plus returns and regional managers, in BigQuery.</p></div>
+      <div><h3>Model</h3><p>SQL builds daily tables overall, by region and by category.</p></div>
+      <div><h3>Watch</h3><p>A Python check flags any table that is more than 24 hours old.</p></div>
+      <div><h3>Still to do</h3><p>The Tableau dashboard is not finished yet.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container foot__row">
+    <p class="foot__name">Russel King Enriquez</p>
+    <p class="foot__links"><a href="mailto:kingenriquez01@gmail.com">kingenriquez01@gmail.com</a><a href="https://www.linkedin.com/in/russel-king-enriquez-3507b7225">LinkedIn</a></p>
+    <p class="foot__note" data-i18n="foot.place">Cavite, Philippines. Projects here use sample or made-up data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

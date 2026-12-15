@@ -1,0 +1,15 @@
+# Russel King Enriquez: website
+
+Plain HTML, CSS and JavaScript. There is no build step.
+
+- `index.html`: for business owners, with the contact form
+- `recruiters.html`: for recruiters
+- `projects/`: project write-ups, in English only
+- `assets/site.js`: Filipino text for the language switch, and the form
+- `assets/site.css`: page styles; colours and fonts are in `assets/tokens.css`
+
+To preview it, run `python -m http.server` in this folder and open http://localhost:8000.
+
+The contact form sends nothing until `data-endpoint` in `index.html` is set.
+
+Designed with [Hallmark](https://github.com/Nutlope/hallmark) (MIT).

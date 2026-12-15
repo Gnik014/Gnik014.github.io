@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor & Pine: customer and payment report in Power BI</title>
+<meta name="description" content="A six-page Power BI report on customer return rates, payments and risk alerts, built on made-up data.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-title="">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="nav">
+  <nav class="container nav__row" aria-label="Main">
+    <a class="nav__mark" href="../index.html">Russel King Enriquez</a>
+    <a class="nav__link" href="../index.html#projects" data-i18n="nav.projects">Projects</a>
+    <a class="nav__link" href="../recruiters.html" data-i18n="nav.recruiters">For recruiters</a>
+    <select class="lang" name="lang" aria-label="Language / Wika" autocomplete="off">
+      <option value="en" lang="en">English</option>
+      <option value="fil" lang="fil">Filipino</option>
+    </select>
+  </nav>
+</header>
+<main id="main">
+<section class="container banner" lang="en">
+    <p class="only-fil caption" lang="fil" data-i18n="note.english"></p>
+    <h1>Which customers come back, and who pays.</h1>
+    <p class="lead">A six-page Power BI report for a made-up online gaming company.</p>
+  </section>
+
+  <section class="container section--s" lang="en">
+    <div class="split split--wide">
+      <figure>
+        <div class="shot"><img src="../assets/img/harbor-pine-summary.png" width="918" height="512" fetchpriority="high" alt="Power BI summary page: 2,413 depositors, 21.6 percent day-7 retention, and monthly deposits rising to about one million dollars in November while income falls."></div>
+        <figcaption>Power BI report. The company and its data are made up, modelled on an online gaming company.</figcaption>
+      </figure>
+      <div class="stack">
+        <h2>Deposits rose while income fell</h2>
+        <p class="lead">November deposits reached $1.04 million. Income dropped from $742,000 to $407,000.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section" lang="en">
+    <div class="head"><h2>Referred customers stay longest</h2><p class="lead">Share of new customers who were back on day seven, by where they came from.</p></div>
+    <dl class="bars"><div class="is-key"><dt>Referral</dt><dd class="bar" aria-hidden="true"><i style="--w: 87.7%"></i></dd><dd class="num">26.3%</dd></div><div><dt>Organic</dt><dd class="bar" aria-hidden="true"><i style="--w: 86.7%"></i></dd><dd class="num">26.0%</dd></div><div><dt>Affiliate</dt><dd class="bar" aria-hidden="true"><i style="--w: 71.0%"></i></dd><dd class="num">21.3%</dd></div><div><dt>Paid social</dt><dd class="bar" aria-hidden="true"><i style="--w: 57.7%"></i></dd><dd class="num">17.3%</dd></div><div><dt>Influencer</dt><dd class="bar" aria-hidden="true"><i style="--w: 56.7%"></i></dd><dd class="num">17.0%</dd></div></dl>
+    <p class="caption">11,877 made-up customers who joined early enough to measure. Bars run from 0 to 30%.</p>
+  </section>
+
+  <section class="band" lang="en">
+    <div class="container split">
+      <div class="stack">
+        <h2>One in eight deposits failed</h2>
+        <p class="lead">Reaching a limit was the top reason, ahead of low balances and bank refusals.</p>
+      </div>
+      <div class="sheet">
+        <table>
+          <caption>Failed deposits by reason</caption>
+          <thead><tr><th scope="col">Reason</th><th scope="col" class="num">Attempts</th><th scope="col" class="num">Amount</th></tr></thead>
+          <tbody>
+            <tr class="is-key"><th scope="row">Limit reached</th><td class="num">792</td><td class="num">$361,013</td></tr>
+            <tr><th scope="row">Insufficient funds</th><td class="num">320</td><td class="num">$113,400</td></tr>
+            <tr><th scope="row">Refused by bank</th><td class="num">302</td><td class="num">$89,417</td></tr>
+            <tr><th scope="row">Processor timeout</th><td class="num">186</td><td class="num">$64,750</td></tr>
+            <tr><th scope="row">Cancelled by user</th><td class="num">154</td><td class="num">$73,648</td></tr>
+          </tbody>
+        </table>
+        <p class="caption">1,777 of 14,009 deposit attempts failed. A further 23 needed an identity check.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section--s" lang="en">
+    <div class="head"><h2>What the report covers</h2></div>
+    <div class="rows">
+      <div><h3>Customers</h3><p>New sign-ups, return rates and VIP tiers.</p></div>
+      <div><h3>Payments</h3><p>Deposits, withdrawals, failures and chargebacks.</p></div>
+      <div><h3>Risk alerts</h3><p>Spending limits, cool-off periods and self-exclusions.</p></div>
+      <div><h3>The data</h3><p>A Python script generates all of it, so no real customer is in it.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container foot__row">
+    <p class="foot__name">Russel King Enriquez</p>
+    <p class="foot__links"><a href="mailto:kingenriquez01@gmail.com">kingenriquez01@gmail.com</a><a href="https://www.linkedin.com/in/russel-king-enriquez-3507b7225">LinkedIn</a></p>
+    <p class="foot__note" data-i18n="foot.place">Cavite, Philippines. Projects here use sample or made-up data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
