@@ -128,7 +128,7 @@ const FIL = {
   'rec.built': 'Mga project na ako ang gumawa',
   'rec.open': 'Bukas ako sa bagong trabaho',
   'rec.roles': 'Data Analyst, AI Automation at AI Development roles, sa labas ng online gaming.',
-  'rec.cases': 'Case studies at video walkthroughs',
+  'rec.cases': 'Case studies at live na Tableau demo',
 
   'foot.place': 'Cavite, Philippines. Sample o gawa-gawang data ang gamit sa mga project dito.'
 };
