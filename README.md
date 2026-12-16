@@ -13,6 +13,6 @@ Plain HTML, CSS and JavaScript. There is no build step.
 
 To preview it, run `python -m http.server` in this folder and open http://localhost:8000.
 
-The contact form sends nothing until `data-endpoint` in `index.html` is set.
+The contact forms in `index.html` and `ai-for-your-team.html` send to the Google Apps Script web app in their `data-endpoint`. If its address changes, update both.
 
 Designed with [Hallmark](https://github.com/Nutlope/hallmark) (MIT).
