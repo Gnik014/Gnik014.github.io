@@ -1,0 +1,113 @@
+rid,panel,wave,quarter,region,area,age,gender,income,employment,occupation,education,civil,household,ofw,digital,weight,main,bank_count,motive
+700,700,1,2020 Q1,CALABARZON,Urban,30,Woman,25000,Employee,Operations,College,Married,7,0,2,0.85,2,1,Single bank
+1600,1600,1,2020 Q1,Bicol,Rural,72,Man,15000,Retired,Retired,College,Other,3,0,1,1.19,3,1,Single bank
+3400,3400,1,2020 Q1,Central Visayas,Urban,61,Woman,95000,Employee,Technology,Postgraduate,Other,4,0,1,0.85,3,2,Convenience
+4700,4700,1,2020 Q1,CAR,Rural,59,Man,150000,Employee,Administration,College,Married,3,1,2,1.19,5,1,Single bank
+5700,5700,2,2020 Q2,Northern Mindanao,Urban,24,Woman,15000,Employee,Operations,Secondary,Single,5,1,4,0.85,2,1,Single bank
+6600,6600,2,2020 Q2,NCR,Urban,34,Man,150000,Employee,Education,Vocational,Single,6,1,5,0.85,6,1,Single bank
+8400,8400,2,2020 Q2,Western Visayas,Rural,60,Man,95000,Other,Other,Vocational,Other,1,0,1,1.19,2,1,Single bank
+9700,9700,2,2020 Q2,MIMAROPA,Urban,61,Woman,25000,Employee,Education,Postgraduate,Single,6,0,1,0.85,7,1,Single bank
+10700,10700,3,2020 Q3,Davao,Rural,47,Woman,60000,Self-employed,Sales,Postgraduate,Other,7,1,4,1.19,2,1,Single bank
+11600,11600,3,2020 Q3,NCR,Urban,54,Woman,40000,Other,Other,Secondary,Single,5,0,3,0.85,2,2,Better rates
+13400,13400,3,2020 Q3,CALABARZON,Urban,67,Man,40000,Retired,Retired,Postgraduate,Single,1,0,3,0.85,1,2,Payroll
+14700,14700,3,2020 Q3,Bicol,Rural,55,Woman,150000,Employee,Sales,Postgraduate,Married,1,1,3,1.19,3,1,Single bank
+15700,15700,4,2020 Q4,BARMM,Rural,49,Man,60000,Employee,Technology,Secondary,Single,2,0,4,1.19,1,1,Single bank
+16600,16600,4,2020 Q4,Davao,Urban,22,Woman,95000,Employee,Operations,Vocational,Other,7,0,5,0.85,2,1,Single bank
+18400,18400,4,2020 Q4,NCR,Urban,66,Woman,40000,Self-employed,Sales,Secondary,Single,7,0,1,0.85,3,1,Single bank
+19700,19700,4,2020 Q4,MIMAROPA,Urban,63,Woman,15000,Employee,Technology,College,Other,2,1,2,0.85,2,2,Better rates
+20700,20700,5,2021 Q1,Western Visayas,Rural,67,Man,60000,Employee,Operations,Postgraduate,Single,6,0,4,1.19,1,1,Single bank
+21600,21600,5,2021 Q1,CALABARZON,Rural,70,Woman,40000,Employee,Technology,Vocational,Other,2,0,2,1.19,1,1,Single bank
+23400,23400,5,2021 Q1,Western Visayas,Urban,52,Man,95000,Other,Other,Vocational,Married,4,0,4,0.85,7,1,Single bank
+24700,24700,5,2021 Q1,Central Luzon,Urban,67,Man,25000,Employee,Administration,Vocational,Other,7,0,2,0.85,2,3,Better rates
+25700,25700,6,2021 Q2,BARMM,Urban,52,Woman,40000,Employee,Administration,Vocational,Other,5,0,2,0.85,2,1,Single bank
+26600,26600,6,2021 Q2,Central Visayas,Urban,69,Woman,60000,Self-employed,Administration,Secondary,Single,5,0,4,0.85,1,1,Single bank
+28400,28400,6,2021 Q2,Central Visayas,Urban,41,Man,25000,Self-employed,Technology,College,Other,3,0,3,0.85,2,1,Single bank
+29700,29700,6,2021 Q2,Northern Mindanao,Urban,30,Woman,25000,Self-employed,Sales,Postgraduate,Other,1,1,3,0.85,6,3,Payroll
+30700,30700,7,2021 Q3,Central Visayas,Rural,46,Woman,95000,Self-employed,Operations,Postgraduate,Married,6,1,5,1.19,1,1,Single bank
+31600,31600,7,2021 Q3,Central Luzon,Urban,45,Man,15000,Self-employed,Education,Postgraduate,Single,7,0,1,0.85,1,2,Backup
+33400,33400,7,2021 Q3,Northern Mindanao,Rural,67,Woman,25000,Employee,Administration,Vocational,Other,4,0,2,1.19,1,2,Backup
+34700,34700,7,2021 Q3,BARMM,Rural,47,Man,40000,Employee,Administration,Secondary,Single,7,0,2,1.19,5,1,Single bank
+35700,35700,8,2021 Q4,Central Luzon,Rural,64,Man,25000,Employee,Education,Vocational,Single,2,0,1,1.19,5,1,Single bank
+36600,36600,8,2021 Q4,SOCCSKSARGEN,Rural,21,Woman,60000,Self-employed,Administration,Vocational,Married,1,0,5,1.19,6,1,Single bank
+38400,38400,8,2021 Q4,Eastern Visayas,Rural,48,Man,95000,Self-employed,Administration,Vocational,Single,7,1,2,1.19,1,2,Payroll
+39700,39700,8,2021 Q4,SOCCSKSARGEN,Urban,46,Woman,15000,Employee,Technology,Vocational,Single,5,0,5,0.85,6,1,Single bank
+40700,40700,9,2022 Q1,CALABARZON,Urban,37,Woman,15000,Other,Other,Postgraduate,Married,4,0,2,0.85,7,1,Single bank
+41600,41600,9,2022 Q1,Ilocos,Urban,48,Woman,40000,Employee,Operations,Postgraduate,Other,4,0,2,0.85,2,1,Single bank
+43400,43400,9,2022 Q1,CALABARZON,Rural,60,Woman,40000,Employee,Administration,College,Other,7,0,1,1.19,1,2,Lower fees
+44700,44700,9,2022 Q1,Zamboanga Peninsula,Rural,38,Man,150000,Other,Other,College,Other,1,1,1,1.19,5,2,Lower fees
+45700,45700,10,2022 Q2,Eastern Visayas,Rural,33,Woman,60000,Other,Other,College,Married,6,1,4,1.19,4,1,Single bank
+46600,46600,10,2022 Q2,Zamboanga Peninsula,Rural,21,Woman,15000,Employee,Sales,Postgraduate,Married,2,0,3,1.19,3,1,Single bank
+48400,48400,10,2022 Q2,Davao,Rural,19,Woman,60000,Employee,Operations,Postgraduate,Other,1,0,3,1.19,4,2,Backup
+49700,49700,10,2022 Q2,Caraga,Urban,30,Woman,40000,Other,Other,College,Married,5,1,2,0.85,5,3,Backup
+50700,50700,11,2022 Q3,Central Visayas,Urban,21,Woman,40000,Employee,Education,College,Married,5,0,5,0.85,4,1,Single bank
+51600,51600,11,2022 Q3,SOCCSKSARGEN,Urban,22,Man,15000,Self-employed,Administration,Secondary,Single,4,1,4,0.85,2,1,Single bank
+53400,53400,11,2022 Q3,Eastern Visayas,Urban,50,Man,150000,Other,Other,Postgraduate,Single,1,0,5,0.85,1,1,Single bank
+54700,54700,11,2022 Q3,Northern Mindanao,Urban,52,Woman,25000,Other,Other,Secondary,Married,3,0,5,0.85,4,1,Single bank
+55700,55700,12,2022 Q4,Northern Mindanao,Rural,50,Man,40000,Self-employed,Technology,Secondary,Other,1,0,5,1.19,1,2,Convenience
+56600,56600,12,2022 Q4,CAR,Rural,42,Woman,25000,Other,Other,College,Single,4,0,3,1.19,4,2,Convenience
+58400,58400,12,2022 Q4,Central Luzon,Rural,24,Woman,40000,Employee,Administration,Vocational,Married,6,1,5,1.19,1,1,Single bank
+59700,59700,12,2022 Q4,CAR,Rural,19,Woman,150000,Employee,Technology,Secondary,Single,2,1,4,1.19,1,1,Single bank
+60700,60700,13,2023 Q1,Western Visayas,Rural,23,Man,25000,Employee,Education,Vocational,Other,5,0,4,1.19,2,1,Single bank
+61600,61600,13,2023 Q1,Zamboanga Peninsula,Rural,38,Man,95000,Self-employed,Sales,Postgraduate,Other,7,0,3,1.19,8,2,Lower fees
+63400,63400,13,2023 Q1,SOCCSKSARGEN,Urban,50,Woman,95000,Self-employed,Operations,College,Other,2,1,2,0.85,2,1,Single bank
+64700,64700,13,2023 Q1,Caraga,Urban,48,Woman,25000,Self-employed,Operations,Secondary,Other,5,0,2,0.85,7,2,Convenience
+65700,65700,14,2023 Q2,NCR,Urban,39,Man,95000,Other,Other,Postgraduate,Single,2,0,3,0.85,3,1,Single bank
+66600,66600,14,2023 Q2,Cagayan Valley,Rural,58,Man,40000,Employee,Technology,Vocational,Married,1,1,1,1.19,8,2,Payroll
+68400,68400,14,2023 Q2,Central Visayas,Urban,25,Woman,95000,Employee,Sales,Postgraduate,Single,7,1,3,0.85,4,2,Better rates
+69700,69700,14,2023 Q2,Caraga,Rural,56,Man,150000,Other,Other,College,Other,1,0,1,1.19,4,2,Convenience
+70700,70700,15,2023 Q3,Western Visayas,Rural,28,Woman,60000,Self-employed,Administration,Secondary,Married,4,0,2,1.19,3,1,Single bank
+71600,71600,15,2023 Q3,BARMM,Rural,61,Woman,150000,Retired,Retired,College,Single,7,0,3,1.19,3,1,Single bank
+73400,73400,15,2023 Q3,Bicol,Urban,28,Woman,15000,Other,Other,Vocational,Married,4,0,2,0.85,5,1,Single bank
+74700,74700,15,2023 Q3,MIMAROPA,Rural,61,Woman,15000,Employee,Operations,College,Single,2,0,3,1.19,3,1,Single bank
+75700,75700,16,2023 Q4,Western Visayas,Urban,51,Woman,150000,Other,Other,Secondary,Single,2,0,5,0.85,7,1,Single bank
+76600,76600,16,2023 Q4,Davao,Rural,25,Man,25000,Employee,Education,College,Single,7,0,4,1.19,3,1,Single bank
+78400,78400,16,2023 Q4,Zamboanga Peninsula,Urban,67,Man,15000,Employee,Operations,College,Single,4,0,1,0.85,2,2,Payroll
+79700,79700,16,2023 Q4,Zamboanga Peninsula,Rural,73,Woman,60000,Retired,Retired,College,Married,1,0,1,1.19,5,2,Lower fees
+80700,80700,17,2024 Q1,CAR,Urban,64,Man,25000,Employee,Education,Vocational,Single,3,1,3,0.85,2,1,Single bank
+81600,81600,17,2024 Q1,Davao,Rural,55,Woman,150000,Self-employed,Technology,College,Single,7,1,1,1.19,1,1,Single bank
+83400,83400,17,2024 Q1,Zamboanga Peninsula,Urban,55,Woman,40000,Employee,Administration,College,Other,7,0,2,0.85,5,1,Single bank
+84700,84700,17,2024 Q1,Bicol,Urban,55,Woman,95000,Employee,Administration,Postgraduate,Single,1,0,1,0.85,6,1,Single bank
+85700,85700,18,2024 Q2,Western Visayas,Urban,65,Woman,60000,Employee,Education,Secondary,Other,3,0,4,0.85,6,1,Single bank
+86600,86600,18,2024 Q2,CAR,Urban,51,Woman,60000,Self-employed,Administration,College,Single,3,1,4,0.85,4,2,Payroll
+88400,88400,18,2024 Q2,Bicol,Rural,74,Man,25000,Employee,Technology,Vocational,Other,3,1,1,1.19,6,2,Payroll
+89700,89700,18,2024 Q2,SOCCSKSARGEN,Rural,36,Woman,40000,Self-employed,Administration,College,Married,5,0,2,1.19,12,2,Convenience
+90700,90700,19,2024 Q3,Eastern Visayas,Urban,45,Man,40000,Other,Other,Secondary,Single,6,0,3,0.85,6,1,Single bank
+91600,91600,19,2024 Q3,CALABARZON,Rural,69,Man,25000,Self-employed,Sales,Postgraduate,Married,1,0,3,1.19,3,2,Payroll
+93400,93400,19,2024 Q3,Davao,Urban,32,Man,60000,Self-employed,Operations,Secondary,Single,3,1,3,0.85,7,1,Single bank
+94700,94700,19,2024 Q3,Cagayan Valley,Urban,55,Woman,150000,Self-employed,Education,Postgraduate,Other,5,0,4,0.85,2,3,Convenience
+95700,95700,20,2024 Q4,CAR,Urban,48,Man,150000,Employee,Operations,Secondary,Other,1,0,4,0.85,7,2,Convenience
+96600,96600,20,2024 Q4,Zamboanga Peninsula,Urban,59,Man,15000,Employee,Education,Postgraduate,Married,1,0,5,0.85,1,1,Single bank
+98400,98400,20,2024 Q4,CAR,Rural,50,Man,95000,Other,Other,Vocational,Married,1,0,4,1.19,1,2,Convenience
+99700,99700,20,2024 Q4,Central Luzon,Urban,67,Man,40000,Retired,Retired,Vocational,Single,5,0,5,0.85,10,1,Single bank
+100700,100700,21,2025 Q1,Cagayan Valley,Urban,40,Woman,150000,Self-employed,Operations,College,Other,6,0,2,0.85,1,2,Lower fees
+101600,101600,21,2025 Q1,Cagayan Valley,Urban,54,Woman,150000,Self-employed,Administration,College,Married,7,0,5,0.85,10,2,Lower fees
+103400,103400,21,2025 Q1,NCR,Urban,65,Woman,60000,Employee,Technology,Postgraduate,Married,3,0,3,0.85,5,2,Payroll
+104700,104700,21,2025 Q1,Davao,Urban,31,Man,15000,Employee,Operations,Secondary,Married,4,0,5,0.85,3,1,Single bank
+105700,105700,22,2025 Q2,Central Visayas,Urban,40,Woman,60000,Self-employed,Administration,Vocational,Married,1,1,4,0.85,3,2,Remittance
+106600,106600,22,2025 Q2,Bicol,Rural,61,Man,150000,Employee,Operations,College,Other,5,0,2,1.19,3,3,Better rates
+108400,108400,22,2025 Q2,Cagayan Valley,Urban,71,Man,15000,Employee,Administration,Vocational,Other,5,0,5,0.85,2,2,Convenience
+109700,109700,22,2025 Q2,SOCCSKSARGEN,Urban,27,Woman,15000,Self-employed,Operations,Postgraduate,Other,6,1,3,0.85,9,1,Single bank
+110700,110700,23,2025 Q3,Western Visayas,Urban,23,Woman,150000,Employee,Administration,Vocational,Married,1,0,4,0.85,3,3,Payroll
+111600,111600,23,2025 Q3,Cagayan Valley,Rural,48,Man,150000,Employee,Technology,Postgraduate,Married,7,0,5,1.19,1,1,Single bank
+113400,113400,23,2025 Q3,NCR,Urban,61,Woman,60000,Employee,Operations,Secondary,Other,1,0,4,0.85,9,1,Single bank
+114700,114700,23,2025 Q3,Central Luzon,Rural,21,Man,150000,Employee,Technology,Postgraduate,Single,4,0,5,1.19,2,1,Single bank
+115700,115700,24,2025 Q4,Bicol,Rural,62,Man,95000,Retired,Retired,Secondary,Single,5,0,4,1.19,11,2,Convenience
+116600,116600,24,2025 Q4,Ilocos,Urban,53,Man,25000,Other,Other,Postgraduate,Other,1,1,5,0.85,9,1,Single bank
+118400,118400,24,2025 Q4,Zamboanga Peninsula,Urban,46,Woman,40000,Employee,Education,Vocational,Married,1,0,5,0.85,11,2,Payroll
+119700,119700,24,2025 Q4,Caraga,Rural,72,Woman,40000,Employee,Education,College,Married,7,0,1,1.19,1,2,Convenience
+120700,120700,25,2026 Q1,Cagayan Valley,Rural,55,Man,40000,Self-employed,Technology,Vocational,Other,3,0,4,1.19,2,1,Single bank
+121600,121600,25,2026 Q1,NCR,Urban,26,Woman,95000,Employee,Administration,Vocational,Other,7,0,4,0.85,7,1,Single bank
+123400,123400,25,2026 Q1,Davao,Rural,34,Man,60000,Other,Other,Vocational,Single,7,0,5,1.19,3,1,Single bank
+124700,124700,25,2026 Q1,CAR,Rural,35,Man,25000,Self-employed,Sales,Postgraduate,Married,3,0,2,1.19,3,3,Backup
+125700,125700,26,2026 Q2,BARMM,Rural,25,Man,15000,Employee,Education,College,Married,7,0,5,1.19,7,1,Single bank
+126600,126600,26,2026 Q2,NCR,Urban,59,Woman,60000,Employee,Sales,College,Married,3,0,1,0.85,10,3,Lower fees
+128400,128400,26,2026 Q2,SOCCSKSARGEN,Urban,40,Man,150000,Self-employed,Sales,College,Single,5,0,4,0.85,6,1,Single bank
+129700,129700,26,2026 Q2,Zamboanga Peninsula,Urban,53,Woman,95000,Self-employed,Technology,College,Other,1,0,5,0.85,12,1,Single bank
+130700,130700,27,2026 Q3,Bicol,Rural,48,Woman,60000,Employee,Sales,Secondary,Other,3,1,2,1.19,1,1,Single bank
+131600,131600,27,2026 Q3,Central Visayas,Urban,36,Man,95000,Employee,Administration,Postgraduate,Other,2,0,2,0.85,1,1,Single bank
+133400,133400,27,2026 Q3,Western Visayas,Rural,65,Man,15000,Self-employed,Operations,Vocational,Other,4,0,1,1.19,1,1,Single bank
+134700,134700,27,2026 Q3,Central Visayas,Rural,60,Woman,150000,Employee,Technology,Postgraduate,Single,4,0,4,1.19,1,2,Backup
+135700,135700,28,2026 Q4,SOCCSKSARGEN,Urban,47,Woman,60000,Employee,Sales,Postgraduate,Married,2,0,5,0.85,11,1,Single bank
+136600,136600,28,2026 Q4,NCR,Urban,38,Man,15000,Employee,Administration,Vocational,Single,5,1,5,0.85,5,3,Lower fees
+138400,138400,28,2026 Q4,Central Luzon,Rural,19,Man,25000,Employee,Administration,Postgraduate,Married,1,0,3,1.19,10,2,Convenience
+139700,139700,28,2026 Q4,Davao,Rural,71,Woman,150000,Self-employed,Sales,Secondary,Single,1,0,2,1.19,5,1,Single bank

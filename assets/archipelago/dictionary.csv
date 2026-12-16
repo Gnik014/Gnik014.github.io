@@ -1,0 +1,59 @@
+﻿Table,Field,Type,Definition
+banks,bank,Integer,"Bank ID, primary key"
+banks,name,Text,Fictional display name
+banks,kind,Text,Traditional or Digital
+banks,launch,Integer,"First eligible wave, 1–28"
+responses,rid,Integer,"Interview ID, primary key"
+responses,panel,Integer,Person ID across waves
+responses,wave,Integer,"Quarter index, 1–28"
+responses,quarter,Text,"Calendar label, 2020 Q1 to 2026 Q4"
+responses,region,Text,One of 17 simulated region labels
+responses,area,Text,Urban or Rural
+responses,age,Integer,"Years, 18–74 at entry, up to 80 later"
+responses,gender,Text,"Woman or Man, limited simulation"
+responses,income,Integer,"Income code, 15000 to 150000, period unspecified"
+responses,employment,Text,Employment status
+responses,occupation,Text,Job group or employment status
+responses,education,Text,Education level
+responses,civil,Text,Civil status
+responses,household,Integer,"Household size, 1–7"
+responses,ofw,Binary,Overseas Filipino worker indicator
+responses,digital,Integer,"Digital affinity, 1–5"
+responses,weight,Decimal,"Area multiplier, 0.85 urban or 1.19 rural"
+responses,main,Integer,Primary bank ID → banks.bank
+responses,bank_count,Integer,"Distinct banks used, 1–4"
+responses,motive,Text,Reason for multiple banks or Single bank
+relations,id,Integer,"Relationship ID, primary key"
+relations,rid,Integer,Interview → responses.rid
+relations,bank,Integer,Used institution → banks.bank
+relations,primary_flag,Binary,Main bank indicator
+relations,wallet,Integer,"Allocation percentage, totals 100 per interview"
+relations,nps,Integer,"Recommendation score, 0–10"
+relations,csat,Integer,Satisfaction rating (1–5)
+relations,ces,Integer,Ease rating (1–5)
+relations,trust,Integer,Trust rating (1–5)
+relations,fees,Integer,Fee value rating (1–5)
+relations,service,Integer,Service rating (1–5)
+relations,app,Integer,"Digital experience rating, Mobile or Web only (1–5)"
+relations,branch,Integer,"Branch rating, Branch only (1–5)"
+relations,atm,Integer,"ATM rating, ATM only (1–5)"
+relations,complaint,Binary,Complaint indicator
+relations,resolved,Binary,"Resolution indicator, complainants only"
+relations,switching,Binary,Switching intent indicator
+relations,loyalty,Integer,Loyalty rating (1–5)
+relations,channel,Text,"Mobile, Web, ATM or Branch"
+relations,comment,Text,Optional generated feedback
+products,id,Integer,"Relationship → relations.id, key with product"
+products,product,Text,"Eligible offering, key with id"
+products,category,Text,Product family
+products,owned,Binary,Ownership indicator
+products,active,Binary,Past month use indicator
+products,frequency,Integer,"Monthly uses, 1–25 if active, else 0"
+products,satisfaction,Integer,"Product rating, owners only (1–5)"
+products,intent,Binary,"Take-up intent indicator, 0 outside aware nonowners"
+products,aware,Binary,Product recognition indicator
+funnel,rid,Integer,"Interview → responses.rid, key with bank"
+funnel,bank,Integer,"Launched institution → banks.bank, key with rid"
+funnel,aware,Binary,Bank recognition indicator
+funnel,consider,Binary,"Consideration indicator, includes users"
+funnel,used,Binary,Use indicator
